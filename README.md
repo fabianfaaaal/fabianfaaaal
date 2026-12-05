@@ -1,38 +1,33 @@
 <div align="center">
 
-<img src="assets/ruta-niebla.jpg" alt="Ilustración retro de una ruta serrana nocturna entre montañas y niebla" />
+<img src="assets/ruta-niebla.jpg" alt="Retro illustration of a mountain road at night, surrounded by mountains and fog" />
 
+# Hi, I'm Fabián! 👋
 
-# ¡Hola, soy Fabián! 👋
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=650&lines=Video+games+%2B+emergent+systems;Prototypes%2C+agents+and+open+source;Imagining+what+happens+when+systems+meet" alt="Video games, emergent systems and open source" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=650&lines=Videojuegos+%2B+sistemas+emergentes;Prototipos%2C+agentes+y+c%C3%B3digo+abierto;Imaginando+qu%C3%A9+pasa+cuando+todo+se+cruza" alt="Videojuegos, sistemas emergentes y código abierto" />
-
-**Desarrollador indie · Godot · Open source**
+**Indie developer · Godot · Open source**
 
 </div>
 
-Soy Fabián, desarrollador independiente. Disfruto trabajar con Godot, experimentar con prototipos mientras desarrollo mis juegos y aprender herramientas para integrar agentes en Companion IA. Amo el open source y el 80 % del tiempo estoy pensando en sistemas y en lo que puede surgir cuando se cruzan. También estudio Psicología en la UNC.
+I'm Fabián, an independent developer. I enjoy working with Godot, experimenting with prototypes while developing my games, and learning about tools for integrating agents into Companion IA. I love open source, and I spend 80% of my time thinking about systems and what can emerge when they intersect. I also study Psychology at the National University of Córdoba (UNC).
 
-## 🎮 Mis proyectos
+## 🎮 My projects
 
 ### 🚗 Todavía Hay Camino
 
-Es un prototipo jugable de conducción tranquila y simulación de vida en la sierra cordobesa: empezás manejando para ganarte la vida y de a poco descubrís que también te gusta viajar. Al repartir una pizza, no alcanza con llegar: importan el tiempo, si sigue caliente y cuánto castigaste el pedido por el camino.
+A playable prototype combining relaxed driving and life simulation in the hills of Córdoba, Argentina: you start driving to earn a living and gradually discover that you enjoy the journey itself. When delivering a pizza, just getting there isn't enough: what matters is how long it took, whether it's still hot, and how much the order got knocked around along the way.
 
 ### 🛗 Orden 33
 
-Es un FPS narrativo de extracción en desarrollo: preparás tu equipo en un refugio, subís en ascensor hacia una megaestructura y decidís qué arriesgar antes de intentar volver con lo que encontraste. Una de las cosas que estoy explorando es cómo se siente habitar ese mundo, desde ver tu propio cuerpo en primera persona hasta su animación procedural.
+A narrative extraction FPS in development: you prepare your gear in a refuge, take an elevator up into a megastructure, and decide what to risk before trying to return with what you've found. One of the things I'm exploring is what it feels like to inhabit that world, from seeing your own body in first person to its procedural animation.
 
-**Objetivo estimado de lanzamiento:** principios de 2029.
+**Estimated launch target:** early 2029.
 
 ### 🤖 [Companion IA](https://github.com/fabianfaaaal/companion-ia)
 
-Es un asistente **open source**, desarrollado con *vibe coding* junto a Codex y Cindy, que busca adaptarse a cada persona y ofrecerle asistencia y orientación configuradas por y para ella. Estoy trabajando en combinar memoria persistente —la *memoteca*, donde se guardan recuerdos—, interacción por voz y múltiples fuentes de contexto para que pueda conocer mejor al usuario.
+An **open-source** assistant, developed through *vibe coding* with Codex and Cindy, that aims to adapt to each person and offer assistance and guidance configured by and for them. I'm working on combining persistent memory — the *memoteca*, where memories are stored — voice interaction, and multiple sources of context so it can better understand its user.
 
-## 🧰 Herramientas
+## 🧰 Tools
 
 **Godot · GDScript · Python · Ollama**
-
-<div align="center">
-
-</div>
