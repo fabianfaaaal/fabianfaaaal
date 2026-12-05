@@ -2,7 +2,6 @@
 
 <img src="assets/ruta-niebla.jpg" alt="Ilustración retro de una ruta serrana nocturna entre montañas y niebla" />
 
-<sub>Ilustración conceptual para este perfil · estética retro 3D</sub>
 
 # ¡Hola, soy Fabián! 👋
 
