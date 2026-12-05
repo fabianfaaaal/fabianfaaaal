@@ -30,10 +30,6 @@ Es un asistente **open source**, desarrollado con *vibe coding* junto a Codex y 
 
 **Godot · GDScript · Python · Ollama**
 
-## 📈 Actividad en GitHub
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fabianfaaaal&theme=github-compact" alt="Gráfico de actividad de GitHub de Fabián" />
-
 <div align="center">
 
 ✨ Siempre imaginando qué pasa cuando los sistemas se encuentran.
