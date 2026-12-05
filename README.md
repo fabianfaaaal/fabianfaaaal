@@ -21,7 +21,7 @@ Es un prototipo jugable de conducción tranquila y simulación de vida en la sie
 
 ### 🛗 Orden 33
 
-Es un FPS narrativo de extracción en desarrollo: preparás tu equipo en un refugio, subís en ascensor hacia una megaestructura y decidís cuánto arriesgar antes de intentar volver con lo que encontraste. Una de las cosas que estoy explorando es cómo se siente habitar ese mundo, desde ver tu propio cuerpo en primera persona hasta su animación procedural.
+Es un FPS narrativo de extracción en desarrollo: preparás tu equipo en un refugio, subís en ascensor hacia una megaestructura y decidís qué arriesgar antes de intentar volver con lo que encontraste. Una de las cosas que estoy explorando es cómo se siente habitar ese mundo, desde ver tu propio cuerpo en primera persona hasta su animación procedural.
 
 **Objetivo estimado de lanzamiento:** principios de 2029.
 
