@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="assets/ruta-niebla.jpg" alt="Ilustración retro de una ruta serrana nocturna entre montañas y niebla" />
+
+<sub>Ilustración conceptual para este perfil · estética retro 3D</sub>
+
 # ¡Hola, soy Fabián! 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=650&lines=Videojuegos+%2B+sistemas+emergentes;Prototipos%2C+agentes+y+c%C3%B3digo+abierto;Imaginando+qu%C3%A9+pasa+cuando+todo+se+cruza" alt="Videojuegos, sistemas emergentes y código abierto" />
